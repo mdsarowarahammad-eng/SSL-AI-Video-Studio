@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="bn"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071426"><meta name="description" content="SSL AI Video Studio">
+<title>SSL AI Video Studio</title><link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/logo.png"><link rel="stylesheet" href="styles.css">
+</head><body>
+<header class="topbar"><a class="brand" href="#"><img src="assets/logo.png" alt="SSL"><span>SSL <b>AI VIDEO STUDIO</b><small>Powered by SSL Software</small></span></a>
+<div class="actions"><button id="langBtn" class="ghost">বাংলা / EN</button><button id="installBtn" class="primary" hidden>Install App</button></div></header>
+<main class="wrap">
+<section class="hero"><div><p class="eyebrow">CREATE • EDIT • ORGANIZE</p><h1 data-bn="আপনার ভিডিও তৈরির স্টুডিও" data-en="Your video creation studio">আপনার ভিডিও তৈরির স্টুডিও</h1>
+<p data-bn="ভিডিওর ধারণা তৈরি করুন, প্রজেক্ট সাজান এবং AI ভিডিও তৈরির কাজ এক জায়গায় গুছিয়ে রাখুন।" data-en="Plan video ideas, organize projects and keep your AI video workflow in one place.">ভিডিওর ধারণা তৈরি করুন, প্রজেক্ট সাজান এবং AI ভিডিও তৈরির কাজ এক জায়গায় গুছিয়ে রাখুন।</p><a class="primary linkbtn" href="#create" data-bn="শুরু করুন" data-en="Get started">শুরু করুন</a></div>
+<div class="hero-art"><div class="play">▶</div><span>STORY → VIDEO</span><div class="glow"></div></div></section>
+<section class="stats"><article><strong id="projectCount">0</strong><span data-bn="আমার প্রজেক্ট" data-en="My projects">আমার প্রজেক্ট</span></article><article><strong>2</strong><span data-bn="তৈরির পদ্ধতি" data-en="Creation modes">তৈরির পদ্ধতি</span></article><article><strong>24/7</strong><span data-bn="আপনার ওয়ার্কস্পেস" data-en="Your workspace">আপনার ওয়ার্কস্পেস</span></article></section>
+<section id="create" class="section"><div class="sectionhead"><div><p class="eyebrow">WORKSPACE</p><h2 data-bn="নতুন ভিডিও প্রজেক্ট" data-en="New video project">নতুন ভিডিও প্রজেক্ট</h2></div></div>
+<div class="tabs"><button class="tab active" data-tab="text" data-bn="লেখা থেকে ভিডিও" data-en="Text to video">লেখা থেকে ভিডিও</button><button class="tab" data-tab="image" data-bn="ছবি থেকে ভিডিও" data-en="Image to video">ছবি থেকে ভিডিও</button></div>
+<div class="panel"><form id="projectForm"><label for="projectName" data-bn="প্রজেক্টের নাম" data-en="Project name">প্রজেক্টের নাম</label><input id="projectName" maxlength="70" placeholder="My first video" required>
+<div id="promptGroup"><label for="prompt" data-bn="ভিডিওর বর্ণনা / Prompt" data-en="Video description / Prompt">ভিডিওর বর্ণনা / Prompt</label><textarea id="prompt" rows="4" maxlength="1200" placeholder="একটি সুন্দর গ্রামের সকালের দৃশ্য, সিনেমাটিক ক্যামেরা মুভমেন্ট..." required></textarea></div>
+<div id="imageGroup" hidden><label for="imageFile" data-bn="ছবি নির্বাচন করুন" data-en="Choose an image">ছবি নির্বাচন করুন</label><input id="imageFile" type="file" accept="image/*"><img id="imagePreview" alt="Selected image preview" hidden></div>
+<div class="formrow"><div><label for="ratio" data-bn="ভিডিও অনুপাত" data-en="Aspect ratio">ভিডিও অনুপাত</label><select id="ratio"><option>16:9</option><option>9:16</option><option>1:1</option></select></div><div><label for="duration" data-bn="সময়" data-en="Duration">সময়</label><select id="duration"><option value="5">5 seconds</option><option value="10">10 seconds</option><option value="15">15 seconds</option></select></div></div>
+<button class="primary full" type="submit" data-bn="প্রজেক্ট সংরক্ষণ করুন" data-en="Save project">প্রজেক্ট সংরক্ষণ করুন</button>
+<p class="notice" data-bn="নোট: এই সংস্করণে প্রজেক্ট পরিকল্পনা ও সংরক্ষণ করা যায়। বাস্তব AI ভিডিও রেন্ডার করতে নিরাপদ সার্ভার ও AI API সংযোগ প্রয়োজন।" data-en="Note: This version saves project plans. Actual AI video rendering requires a secure server and an AI API connection.">নোট: এই সংস্করণে প্রজেক্ট পরিকল্পনা ও সংরক্ষণ করা যায়। বাস্তব AI ভিডিও রেন্ডার করতে নিরাপদ সার্ভার ও AI API সংযোগ প্রয়োজন।</p></form></div></section>
+<section class="section"><div class="sectionhead"><div><p class="eyebrow">LIBRARY</p><h2 data-bn="আপনার প্রজেক্টসমূহ" data-en="Your projects">আপনার প্রজেক্টসমূহ</h2></div><button id="clearBtn" class="ghost" data-bn="সব মুছুন" data-en="Clear all">সব মুছুন</button></div><div id="projects" class="projects"><div class="empty" data-bn="এখনো কোনো প্রজেক্ট নেই। উপরে নতুন প্রজেক্ট তৈরি করুন।" data-en="No projects yet. Create your first project above.">এখনো কোনো প্রজেক্ট নেই। উপরে নতুন প্রজেক্ট তৈরি করুন।</div></div></section>
+</main><footer><b>Developer by SSL Software (A I Sarowar)</b><span>© SSL Software — All Rights Reserved.</span></footer>
+<script src="app.js"></script><script>if('serviceWorker' in navigator) addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));</script>
+</body></html>
